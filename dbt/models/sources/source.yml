@@ -1,0 +1,19 @@
+version: 2
+
+sources:
+  - name: crypto_raw
+    schema: dev
+    tables:
+      - name: raw_stocks_data
+        description: "Raw currency market values ingested from CoinGecko via Airflow."
+        columns:
+          - name: id
+            tests:
+              - not_null
+              - unique
+          - name: symbol
+            tests:
+              - not_null
+          - name: full_name
+          - name: value
+          - name: raw_payload_json
