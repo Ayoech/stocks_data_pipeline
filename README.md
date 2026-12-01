@@ -89,26 +89,7 @@ Docker Compose manages the project's services and provides an isolated developme
 
 The infrastructure runs within Docker containers on Windows 11 using WSL and Ubuntu.
 
-## Project Structure
 
-```text
-airflow-pipeline/
-│
-├── dags/
-│   └── ...
-│
-├── scripts/
-│   └── ...
-│
-├── dbt/
-│   └── ...
-│
-├── docker-compose.yml
-│
-└── README.md
-```
-
-The directory structure above illustrates the main logical components. Adapt the filenames and directories to match the actual repository.
 
 ## Getting Started
 
